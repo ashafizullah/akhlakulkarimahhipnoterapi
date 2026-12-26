@@ -1,5 +1,5 @@
 # robots.txt untuk Akhlakul Karimah Hipnoterapi
-# https://www.akhlakulkarimahhipnoterapi.com
+# https://hipnoterapi.abdulahhubai.com
 
 User-agent: *
 Allow: /
@@ -29,7 +29,7 @@ Disallow: /.claude/
 Disallow: /.agents/
 
 # Sitemap location
-Sitemap: https://www.akhlakulkarimahhipnoterapi.com/sitemap.xml
+Sitemap: https://hipnoterapi.abdulahhubai.com/sitemap.xml
 
 # Host
-Host: https://www.akhlakulkarimahhipnoterapi.com
+Host: https://hipnoterapi.abdulahhubai.com
