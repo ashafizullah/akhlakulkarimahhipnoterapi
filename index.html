@@ -29,8 +29,8 @@
     <meta property="og:url" content="https://hipnoterapi.abdulahhubai.com/" />
     <meta property="og:title" content="Hipnoterapi Muara Enim - Akhlakul Karimah Hipnoterapi (AKH)" />
     <meta property="og:description" content="Layanan Hipnoterapi profesional di Muara Enim. Mengatasi kecemasan, trauma, phobia, insomnia dengan pendekatan Hipnoterapi Modern dan nilai-nilai Islam. Terapis bersertifikat NGH-USA." />
-    <meta property="og:image" content="https://hipnoterapi.abdulahhubai.com/images/og-image.jpg" />
-    <meta property="og:image:secure_url" content="https://hipnoterapi.abdulahhubai.com/images/og-image.jpg" />
+    <meta property="og:image" content="https://hipnoterapi.abdulahhubai.com/images/og-muara.jpg" />
+    <meta property="og:image:secure_url" content="https://hipnoterapi.abdulahhubai.com/images/og-muara.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -43,7 +43,7 @@
     <meta name="twitter:url" content="https://hipnoterapi.abdulahhubai.com/" />
     <meta name="twitter:title" content="Hipnoterapi Muara Enim - Akhlakul Karimah Hipnoterapi (AKH)" />
     <meta name="twitter:description" content="Layanan Hipnoterapi profesional di Muara Enim. Mengatasi kecemasan, trauma, phobia, insomnia dengan pendekatan Hipnoterapi Modern dan nilai-nilai Islam." />
-    <meta name="twitter:image" content="https://hipnoterapi.abdulahhubai.com/images/og-image.jpg" />
+    <meta name="twitter:image" content="https://hipnoterapi.abdulahhubai.com/images/og-muara.jpg" />
     <meta name="twitter:image:alt" content="Akhlakul Karimah Hipnoterapi Muara Enim - Layanan Hipnoterapi Profesional" />
 
     <!-- Additional SEO Meta Tags -->
@@ -51,11 +51,11 @@
     <meta name="geo.placename" content="Muara Enim" />
     <meta name="geo.position" content="-3.7;104.1" />
     <meta name="ICBM" content="-3.7, 104.1" />
-    <meta name="theme-color" content="#065f46" />
+    <meta name="theme-color" content="#e2ebec" />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="images/logo.png" />
-    <link rel="apple-touch-icon" href="images/logo.png" />
+    <link rel="icon" type="image/png" href="images/icon-192.png" />
+    <link rel="apple-touch-icon" href="images/icon-192.png" />
 
     <!-- Schema.org Structured Data (JSON-LD) for SEO -->
     <script type="application/ld+json">
@@ -282,966 +282,469 @@
     }
     </script>
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Google Fonts - Elegant combination -->
+    <!-- Fonts: Markazi Text (judul), Lexend (isi, dirancang untuk mudah dibaca) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-    <!-- Tailwind Config -->
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-              sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
-            },
-            colors: {
-              sage: {
-                50: '#f6f7f4',
-                100: '#e8ebe3',
-                200: '#d4dac9',
-                300: '#b5c0a5',
-                400: '#95a481',
-                500: '#788a64',
-                600: '#5d6d4d',
-                700: '#4a573f',
-                800: '#3d4735',
-                900: '#343d2f',
-              },
-              forest: {
-                50: '#effaf3',
-                100: '#d8f3e1',
-                200: '#b4e6c7',
-                300: '#82d3a5',
-                400: '#4fba80',
-                500: '#2a9d63',
-                600: '#1b7f4e',
-                700: '#166541',
-                800: '#145136',
-                900: '#12432e',
-                950: '#09261a',
-              },
-              gold: {
-                50: '#fdfaed',
-                100: '#f8f0cb',
-                200: '#f1df93',
-                300: '#e9ca5b',
-                400: '#e3b835',
-                500: '#d49d1f',
-                600: '#b87a18',
-                700: '#945817',
-                800: '#7a461a',
-                900: '#673b1b',
-              },
-              cream: {
-                50: '#fefdfb',
-                100: '#fdfaf5',
-                200: '#faf5eb',
-                300: '#f5ecdb',
-                400: '#ecdfc5',
-              }
-            },
-            animation: {
-              'float': 'float 6s ease-in-out infinite',
-              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-              'fade-in': 'fadeIn 0.8s ease-out forwards',
-              'slide-up': 'slideUp 0.8s ease-out forwards',
-              'scale-in': 'scaleIn 0.6s ease-out forwards',
-            },
-            keyframes: {
-              float: {
-                '0%, 100%': { transform: 'translateY(0)' },
-                '50%': { transform: 'translateY(-10px)' },
-              },
-              fadeIn: {
-                '0%': { opacity: '0' },
-                '100%': { opacity: '1' },
-              },
-              slideUp: {
-                '0%': { opacity: '0', transform: 'translateY(30px)' },
-                '100%': { opacity: '1', transform: 'translateY(0)' },
-              },
-              scaleIn: {
-                '0%': { opacity: '0', transform: 'scale(0.95)' },
-                '100%': { opacity: '1', transform: 'scale(1)' },
-              },
-            }
-          }
-        }
-      }
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300..600&family=Markazi+Text:wght@400..700&display=swap" rel="stylesheet">
 
     <style>
-      /* Custom styles */
-      .geometric-pattern {
-        background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30L30 0z' fill='none' stroke='%23166541' stroke-width='0.5' opacity='0.1'/%3E%3Cpath d='M30 10L50 30L30 50L10 30L30 10z' fill='none' stroke='%23166541' stroke-width='0.3' opacity='0.08'/%3E%3C/svg%3E");
+      :root {
+        --kabut: #e2ebec;
+        --kertas: #f8fbfb;
+        --riak: #b7ced3;
+        --tinta: #0b2e3a;
+        --redup: #44626c;
+        --biru: #0a68ab;
+        --jingga: #f4911e;
+        --garis: rgba(11, 46, 58, .18);
+        --judul: "Markazi Text", "Times New Roman", serif;
+        --isi: "Lexend", "Trebuchet MS", sans-serif;
+        --tepi: clamp(1.25rem, 5vw, 5rem);
+        --lebar: 78rem;
       }
 
-      .arabesque-pattern {
-        background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d49d1f' stroke-width='0.5' opacity='0.15'%3E%3Cpath d='M40 0C40 22.09 22.09 40 0 40C22.09 40 40 57.91 40 80C40 57.91 57.91 40 80 40C57.91 40 40 22.09 40 0z'/%3E%3Ccircle cx='40' cy='40' r='15'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3C/g%3E%3C/svg%3E");
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; scroll-padding-top: 4.7rem; -webkit-text-size-adjust: 100%; }
+      body { margin: 0; background: var(--kertas); color: var(--tinta); font: 350 1.0625rem/1.7 var(--isi); -webkit-font-smoothing: antialiased; }
+      img { max-width: 100%; height: auto; display: block; }
+      h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+      ul { list-style: none; }
+      a { color: inherit; }
+      strong { font-weight: 500; }
+      ::selection { background: var(--jingga); color: var(--tinta); }
+      :focus-visible { outline: 3px solid var(--biru); outline-offset: 4px; border-radius: 4px; }
+
+      h1, h2, h3 { font-family: var(--judul); font-weight: 500; text-wrap: balance; }
+      h2 { font-size: clamp(2.75rem, 6vw, 4.75rem); line-height: .92; letter-spacing: -.015em; }
+      .dalam { max-width: var(--lebar); margin-inline: auto; padding-inline: var(--tepi); }
+      .bagian { padding-block: clamp(4.5rem, 10vw, 8.5rem); }
+      .lompat { position: absolute; left: -999px; }
+      .lompat:focus { left: 1rem; top: 1rem; z-index: 100; background: var(--tinta); color: #fff; padding: .75rem 1rem; }
+      .ikon { width: 1.25em; height: 1.25em; fill: currentColor; flex: none; }
+
+      .tombol { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 3.5rem; padding: .75rem 1.6rem; border: 0; border-radius: 99px; background: var(--jingga); color: var(--tinta); font: 500 1.0625rem/1.2 var(--isi); text-decoration: none; cursor: pointer; transition: background-color .2s, transform .2s; }
+      .tombol:hover { background: #ffa63d; }
+      .tombol:active { transform: scale(.98); }
+      .taut { font-weight: 500; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+      .taut:hover { text-decoration-thickness: 2px; }
+
+      /* Navigasi */
+      .nav { position: sticky; top: 0; z-index: 50; background: var(--kabut); border-bottom: 1px solid transparent; transition: border-color .3s, background-color .3s; }
+      .nav.turun { background: var(--kertas); border-color: var(--garis); }
+      .nav .dalam { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.75rem; }
+      .merek { display: flex; align-items: center; gap: .8rem; text-decoration: none; font: 600 1.5rem/1 var(--judul); white-space: nowrap; }
+      .merek img { width: 2.9rem; height: 2.9rem; }
+      .nav ul { display: flex; gap: 2rem; font-size: .975rem; font-weight: 400; }
+      .nav ul a { display: block; padding: .6rem 0; text-decoration: none; }
+      .nav ul a:hover { text-decoration: underline; text-underline-offset: .4em; }
+      .menu { display: none; }
+
+      /* Pembuka: dua arus bertemu */
+      .buka { background: var(--kabut); display: flex; flex-direction: column; min-height: calc(100svh - 4.75rem); overflow: hidden; }
+      .buka .dalam { width: 100%; padding-top: clamp(1.75rem, 5vh, 4rem); position: relative; z-index: 2; }
+      .buka h1 { font-size: clamp(3.4rem, 10.2vw, 8.4rem); line-height: .82; letter-spacing: -.025em; }
+      .buka h1 span { display: block; }
+      .antar { display: grid; grid-template-columns: minmax(0, 32rem) auto; justify-content: space-between; align-items: center; gap: 1.5rem 3rem; margin-top: clamp(1.25rem, 3vh, 2.25rem); }
+      .antar p { font-size: clamp(1.0625rem, 1.4vw, 1.2rem); line-height: 1.6; }
+      .arus { position: relative; flex: 1; min-height: clamp(19rem, 42vh, 30rem); }
+      .arus canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .label { position: absolute; left: max(var(--tepi), calc((100% - var(--lebar)) / 2 + var(--tepi))); padding: .1rem .7rem; background: var(--kabut); border-radius: 99px; font: 500 1.6rem/1.2 var(--judul); }
+      .label.a { top: 20%; color: var(--biru); }
+      .label.b { top: 76%; color: #9a5200; }
+      .napas { position: absolute; right: max(var(--tepi), calc((100% - var(--lebar)) / 2 + var(--tepi))); top: 50%; width: 12.5rem; height: 12.5rem; margin-top: -6.25rem; border: 0; padding: 0; background: none; color: #fff; font: inherit; cursor: pointer; display: grid; place-items: center; border-radius: 50%; }
+      .napas::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--tinta); transform: scale(var(--skala, .92)); transition: transform var(--lama, .3s) cubic-bezier(.45, 0, .55, 1); }
+      .napas:hover::before { background: #124354; }
+      .napas span { position: relative; padding: 0 1.4rem; text-align: center; }
+      .napas b { display: block; font: 500 1.95rem/1 var(--judul); }
+      .napas small { display: block; margin-top: .45rem; font-size: .9rem; line-height: 1.35; }
+
+      /* Layanan */
+      .layanan .kepala { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1.5rem 4rem; align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+      .keluhan { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.2fr) auto; gap: .5rem 3rem; align-items: center; padding: 1.6rem 0; border-top: 1px solid var(--garis); text-decoration: none; position: relative; }
+      li:last-child .keluhan { border-bottom: 1px solid var(--garis); }
+      .keluhan h3 { font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1; transition: transform .35s cubic-bezier(.2, .7, .2, 1); }
+      .keluhan p { color: var(--redup); }
+      .keluhan .ajak { display: inline-flex; gap: .55rem; align-items: center; font-size: .975rem; font-weight: 500; color: var(--biru); white-space: nowrap; }
+      .keluhan::before { content: ""; position: absolute; inset: 0 calc(var(--tepi) * -.5); background: var(--kabut); border-radius: 1rem; opacity: 0; z-index: -1; transition: opacity .25s; }
+      .layanan ul { position: relative; z-index: 0; }
+      .keluhan:hover::before, .keluhan:focus-visible::before { opacity: 1; }
+      .keluhan:hover h3 { transform: translateX(.5rem); }
+
+      /* Terapis */
+      .terapis { background: var(--tinta); color: #eaf3f4; overflow: hidden; }
+      .terapis .dalam { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(3rem, 8vw, 8rem); align-items: center; }
+      .potret { position: relative; }
+      .potret img { position: relative; width: 100%; }
+      .potret::before { content: ""; position: absolute; inset: -90%; background: repeating-radial-gradient(circle, transparent 0 2.4rem, rgba(183, 206, 211, .2) 2.4rem calc(2.4rem + 1px)); -webkit-mask: radial-gradient(circle closest-side, #000 35%, transparent 90%); mask: radial-gradient(circle closest-side, #000 35%, transparent 90%); }
+      .terapis .isi { position: relative; }
+      .terapis .isi > p { margin-top: 1.5rem; max-width: 36rem; color: #cfe0e3; }
+      .terapis strong { color: #fff; }
+      .gelar { margin: 2.5rem 0; }
+      .gelar div { display: grid; grid-template-columns: 5.5rem 1fr; align-items: baseline; padding: 1rem 0; border-top: 1px solid rgba(183, 206, 211, .28); }
+      .gelar dt { font: 500 2.4rem/1 var(--judul); color: var(--jingga); }
+      .gelar b { display: block; font-weight: 500; }
+      .gelar dd { line-height: 1.5; color: #cfe0e3; }
+      .gelar dd b { color: #fff; }
+
+      /* Legalitas */
+      .legal .dalam { display: grid; grid-template-columns: 1fr 1.7fr; gap: 2.5rem 5rem; }
+      .legal .kepala p { margin-top: 1.25rem; color: var(--redup); max-width: 24rem; }
+      .berkas div { display: grid; grid-template-columns: 9rem 1fr; gap: .25rem 2rem; padding: 1.4rem 0; border-top: 1px solid var(--garis); }
+      .berkas div:last-child { border-bottom: 1px solid var(--garis); }
+      .berkas dt { font: 500 1.75rem/1.1 var(--judul); }
+      .berkas dd b { display: block; font-weight: 500; font-size: 1.125rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+      .berkas dd { color: var(--redup); line-height: 1.55; }
+      .berkas dd b { color: var(--tinta); }
+      .berkas dd b + span + b { margin-top: .75rem; }
+
+      /* Tanya jawab */
+      .tanya { background: var(--kabut); }
+      .tanya .dalam { display: grid; grid-template-columns: 1fr 1.7fr; gap: 2.5rem 5rem; align-items: start; }
+      .tanya details { border-top: 1px solid var(--garis); }
+      .tanya details:last-child { border-bottom: 1px solid var(--garis); }
+      .tanya summary { display: flex; justify-content: space-between; gap: 1.5rem; align-items: center; padding: 1.35rem 0; cursor: pointer; list-style: none; font: 500 clamp(1.6rem, 2.4vw, 2rem)/1.08 var(--judul); }
+      .tanya summary::-webkit-details-marker { display: none; }
+      .tanya summary::after { content: ""; flex: none; width: .7rem; height: .7rem; margin-right: .3rem; border: solid var(--biru); border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); transition: transform .25s; }
+      .tanya details[open] summary::after { transform: translateY(25%) rotate(225deg); }
+      .tanya details p { padding: 0 2.5rem 1.75rem 0; max-width: 42rem; }
+
+      /* Kontak */
+      .kontak .dalam { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 3rem clamp(3rem, 6vw, 6rem); align-items: center; }
+      .kontak dl { margin: 2.25rem 0; display: grid; gap: 1.35rem; }
+      .kontak dt { font-size: .95rem; color: var(--redup); }
+      .kontak dd { font-weight: 400; font-size: 1.125rem; line-height: 1.5; }
+      .kontak dd small { display: block; font-size: .975rem; font-weight: 300; color: var(--redup); }
+      .kontak dd .taut { display: inline-block; padding-block: .55rem; margin-block: -.4rem; }
+      .status { font-weight: 500; }
+      .status.buka-kini { color: #0b6b45; }
+      .peta { display: block; position: relative; border-radius: 1.5rem; overflow: hidden; text-decoration: none; }
+      .peta img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: 78% 0; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+      .peta:hover img { transform: scale(1.03); }
+      .peta span { position: absolute; left: 1rem; bottom: 1rem; padding: .8rem 1.3rem; border-radius: 99px; background: var(--kertas); font-weight: 500; font-size: 1rem; line-height: 1.3; }
+
+      /* Kaki */
+      .kaki { background: var(--tinta); color: #cfe0e3; padding-block: 3.5rem; font-size: .975rem; }
+      .kaki .dalam { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.75rem 3rem; }
+      .kaki .merek { color: #fff; }
+      .kaki ul { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; }
+      .kaki li a { display: block; padding: .5rem 0; text-underline-offset: .3em; }
+      .kaki :focus-visible, .terapis :focus-visible { outline-color: var(--jingga); }
+      .kaki p { flex-basis: 100%; }
+
+      .wa { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 40; width: 3.75rem; height: 3.75rem; display: grid; place-items: center; border-radius: 50%; background: #128c4b; color: #fff; font-size: 1.5rem; opacity: 0; visibility: hidden; transform: translateY(.75rem); transition: opacity .25s, transform .25s, visibility .25s; }
+      .wa.tampil { opacity: 1; visibility: visible; transform: none; }
+
+      @media (max-width: 860px) {
+        .menu { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.1rem; border: 1px solid var(--tinta); border-radius: 99px; background: none; color: inherit; font: 500 1rem/1 var(--isi); cursor: pointer; }
+        .nav ul { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 0; padding: .5rem var(--tepi) 1.5rem; background: var(--kertas); border-bottom: 1px solid var(--garis); }
+        .nav ul.terbuka { display: flex; }
+        .nav ul a { padding: .7rem 0; font: 500 1.9rem/1.1 var(--judul); }
+        .antar, .layanan .kepala, .terapis .dalam, .legal .dalam, .tanya .dalam, .kontak .dalam { grid-template-columns: minmax(0, 1fr); }
+        .antar .tombol { justify-self: start; }
+        .arus { min-height: 21rem; }
+        .label { font-size: 1.4rem; }
+        .label.a { top: 9%; } .label.b { top: 82%; }
+        .napas { width: 11rem; height: 11rem; margin-top: -5.5rem; }
+        .napas b { font-size: 1.7rem; }
+        .keluhan { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+        .potret { max-width: 21rem; }
+        .berkas div { grid-template-columns: minmax(0, 1fr); }
+        .tanya details p { padding-right: 0; }
+        .kaki { padding-bottom: 6rem; }
       }
 
-      .star-pattern {
-        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='0.5' opacity='0.1'%3E%3Cpolygon points='50,5 61,35 95,35 68,57 79,91 50,70 21,91 32,57 5,35 39,35'/%3E%3Ccircle cx='50' cy='50' r='20'/%3E%3C/g%3E%3C/svg%3E");
+      @media (max-width: 600px) {
+        .buka h1 { font-size: clamp(3.2rem, 16.5vw, 6rem); }
+        .merek { font-size: clamp(1.2rem, 6vw, 1.5rem); gap: .6rem; }
       }
 
-      .gradient-radial {
-        background: radial-gradient(ellipse at center, var(--tw-gradient-from) 0%, var(--tw-gradient-to) 70%);
+      @media (max-height: 480px) and (orientation: landscape) {
+        .buka .dalam { padding-top: .75rem; }
+        .buka h1 { font-size: clamp(3rem, 7.5vw, 4rem); }
+        .antar { margin-top: 1rem; gap: 1rem; }
       }
 
-      /* Scroll animations */
-      .reveal {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-      }
-
-      .reveal.active {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      .reveal-delay-1 { transition-delay: 0.1s; }
-      .reveal-delay-2 { transition-delay: 0.2s; }
-      .reveal-delay-3 { transition-delay: 0.3s; }
-      .reveal-delay-4 { transition-delay: 0.4s; }
-      .reveal-delay-5 { transition-delay: 0.5s; }
-      .reveal-delay-6 { transition-delay: 0.6s; }
-
-      /* Service card hover effect */
-      .service-card {
-        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-      }
-
-      .service-card:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 25px 50px -12px rgba(22, 101, 65, 0.15);
-      }
-
-      .service-card:hover .service-icon {
-        transform: scale(1.1) rotate(5deg);
-        background: linear-gradient(135deg, #166541, #2a9d63);
-      }
-
-      .service-icon {
-        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-      }
-
-      /* FAQ accordion */
-      .faq-content {
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.4s ease-out, padding 0.4s ease-out;
-      }
-
-      .faq-item.active .faq-content {
-        max-height: 300px;
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      }
-
-      .faq-item.active .faq-icon {
-        transform: rotate(180deg);
-      }
-
-      .faq-icon {
-        transition: transform 0.3s ease;
-      }
-
-      /* WhatsApp button pulse */
-      .wa-pulse {
-        animation: wa-pulse 2s infinite;
-      }
-
-      @keyframes wa-pulse {
-        0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
-        70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
-        100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-      }
-
-      /* Smooth scrollbar */
-      ::-webkit-scrollbar {
-        width: 10px;
-      }
-
-      ::-webkit-scrollbar-track {
-        background: #f6f7f4;
-      }
-
-      ::-webkit-scrollbar-thumb {
-        background: #166541;
-        border-radius: 5px;
-      }
-
-      ::-webkit-scrollbar-thumb:hover {
-        background: #145136;
-      }
-
-      /* Text selection */
-      ::selection {
-        background: #d49d1f;
-        color: white;
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { transition: none !important; }
       }
     </style>
-
 </head>
-<body class="bg-cream-50 text-gray-800 antialiased font-sans">
+<body>
+    <a class="lompat" href="#isi">Langsung ke isi</a>
 
-    <!-- NAVBAR -->
-    <nav class="bg-cream-50/95 backdrop-blur-md sticky top-0 z-50 border-b border-sage-200/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20">
-                <div class="flex items-center">
-                    <a href="#" class="flex-shrink-0 flex items-center group">
-                        <img src="images/logo.png" alt="Logo AKH - Akhlakul Karimah Hipnoterapi Muara Enim" class="h-12 w-12 mr-3 object-contain transition-transform duration-300 group-hover:scale-105">
-                        <div class="flex flex-col">
-                            <span class="font-serif font-bold text-xl text-forest-800 tracking-wide">Akhlakul Karimah</span>
-                            <span class="text-xs font-medium text-gold-600 tracking-widest uppercase">Hipnoterapi Modern</span>
-                        </div>
-                    </a>
-                </div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    </svg>
 
-                <div class="hidden md:flex items-center space-x-1">
-                    <a href="#" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">Beranda</a>
-                    <a href="#services" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">Layanan</a>
-                    <a href="#profile" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">Tentang Kami</a>
-                    <a href="#faq" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">FAQ</a>
-                    <a href="#contact" class="ml-4 bg-gradient-to-r from-forest-700 to-forest-600 hover:from-forest-600 hover:to-forest-500 text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-lg shadow-forest-700/20 transition-all duration-300 transform hover:scale-105 hover:shadow-xl">
-                        Konsultasi Gratis
-                    </a>
-                </div>
-
-                <div class="flex items-center md:hidden">
-                    <button id="mobile-menu-btn" class="inline-flex items-center justify-center p-2 rounded-lg text-forest-600 hover:text-forest-700 hover:bg-forest-50 focus:outline-none transition-colors">
-                        <i data-lucide="menu" class="h-6 w-6"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-cream-50 border-t border-sage-200/50">
-            <div class="px-4 pt-4 pb-6 space-y-2">
-                <a href="#" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 block px-4 py-3 rounded-lg text-base font-medium transition-colors">Beranda</a>
-                <a href="#services" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 block px-4 py-3 rounded-lg text-base font-medium transition-colors">Layanan</a>
-                <a href="#profile" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 block px-4 py-3 rounded-lg text-base font-medium transition-colors">Tentang Kami</a>
-                <a href="#faq" class="text-forest-700 hover:text-forest-600 hover:bg-forest-50 block px-4 py-3 rounded-lg text-base font-medium transition-colors">FAQ</a>
-                <a href="#contact" class="mt-4 w-full text-center bg-gradient-to-r from-forest-700 to-forest-600 text-white block px-4 py-3 rounded-lg text-base font-semibold">Konsultasi Gratis</a>
-            </div>
+    <!-- NAVIGASI -->
+    <nav class="nav" aria-label="Utama">
+        <div class="dalam">
+            <a class="merek" href="#">
+                <img src="images/logo-160.webp" width="160" height="160" alt="Logo AKH - Akhlakul Karimah Hipnoterapi Muara Enim">
+                Akhlakul Karimah<br>Hipnoterapi
+            </a>
+            <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+            <ul id="menu">
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#profile">Terapis</a></li>
+                <li><a href="#legal">Legalitas</a></li>
+                <li><a href="#faq">Tanya jawab</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
         </div>
     </nav>
 
-    <!-- HERO -->
-    <header class="relative min-h-[90vh] flex items-center overflow-hidden" role="banner">
-        <!-- Background layers -->
-        <div class="absolute inset-0 bg-gradient-to-br from-cream-100 via-cream-50 to-sage-50"></div>
-        <div class="absolute inset-0 geometric-pattern opacity-60"></div>
-
-        <!-- Decorative circles -->
-        <div class="absolute top-20 right-10 w-72 h-72 bg-forest-200/20 rounded-full blur-3xl"></div>
-        <div class="absolute bottom-20 left-10 w-96 h-96 bg-gold-200/20 rounded-full blur-3xl"></div>
-
-        <!-- Floating geometric elements -->
-        <div class="absolute top-1/4 right-1/4 w-4 h-4 bg-gold-400/40 rotate-45 animate-float"></div>
-        <div class="absolute top-1/3 right-1/3 w-3 h-3 bg-forest-400/40 rotate-45 animate-float" style="animation-delay: 1s;"></div>
-        <div class="absolute bottom-1/4 left-1/4 w-5 h-5 border-2 border-forest-300/40 rotate-45 animate-float" style="animation-delay: 2s;"></div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-                <!-- Left content -->
-                <div class="text-center lg:text-left">
-                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-forest-900 leading-tight animate-slide-up">
-                        Sembuhkan Jiwa dengan
-                        <span class="block mt-2 bg-gradient-to-r from-forest-700 via-forest-600 to-gold-600 bg-clip-text text-transparent">
-                            Kekuatan Pikiran & Iman
-                        </span>
-                    </h1>
-
-                    <p class="mt-6 text-lg sm:text-xl text-forest-700/80 max-w-xl mx-auto lg:mx-0 leading-relaxed animate-slide-up" style="animation-delay: 0.2s;">
-                        Terapi Pikiran & Perasaan dengan pendekatan <strong class="text-forest-800">Hipnoterapi Modern</strong>. Temukan ketenangan jiwa dan lepaskan beban emosional Anda.
-                    </p>
-
-                    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-slide-up" style="animation-delay: 0.4s;">
-                        <a href="#contact" class="group inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-forest-700 to-forest-600 text-white text-lg font-semibold rounded-full shadow-xl shadow-forest-700/30 hover:shadow-2xl hover:shadow-forest-700/40 transition-all duration-300 transform hover:scale-105">
-                            Mulai Konsultasi
-                            <i data-lucide="arrow-right" class="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1"></i>
-                        </a>
-                        <a href="#services" class="inline-flex items-center justify-center px-8 py-4 bg-cream-100 border-2 border-forest-200 text-forest-700 text-lg font-semibold rounded-full hover:bg-forest-50 hover:border-forest-300 transition-all duration-300">
-                            <i data-lucide="play-circle" class="mr-2 h-5 w-5"></i>
-                            Pelajari Layanan
-                        </a>
-                    </div>
-
-                    <!-- Trust badges -->
-                    <div class="mt-12 pt-8 border-t border-sage-200/50 animate-slide-up" style="animation-delay: 0.6s;">
-                        <div class="flex flex-wrap gap-6 justify-center lg:justify-start">
-                            <div class="flex items-center text-sm text-forest-700">
-                                <div class="w-10 h-10 rounded-full bg-forest-100 flex items-center justify-center mr-3">
-                                    <i data-lucide="award" class="h-5 w-5 text-forest-600"></i>
-                                </div>
-                                <span>Tersertifikasi</span>
-                            </div>
-                            <div class="flex items-center text-sm text-forest-700">
-                                <div class="w-10 h-10 rounded-full bg-sage-100 flex items-center justify-center mr-3">
-                                    <i data-lucide="shield-check" class="h-5 w-5 text-sage-600"></i>
-                                </div>
-                                <span>Privasi Terjamin</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right visual -->
-                <div class="relative animate-scale-in" style="animation-delay: 0.3s;">
-                    <div class="relative">
-                        <!-- Decorative frame -->
-                        <div class="absolute -inset-4 bg-gradient-to-br from-forest-200/50 via-transparent to-gold-200/50 rounded-3xl blur-2xl"></div>
-
-                        <!-- Main image container -->
-                        <div class="relative bg-gradient-to-br from-cream-100 to-sage-100 rounded-3xl p-8 shadow-2xl">
-                            <div class="arabesque-pattern absolute inset-0 rounded-3xl"></div>
-
-                            <!-- Calming visual representation -->
-                            <div class="relative aspect-square max-w-md mx-auto">
-                                <div class="absolute inset-0 flex items-center justify-center">
-                                    <!-- Concentric circles representing peace/calm -->
-                                    <div class="absolute w-full h-full rounded-full border border-forest-200/30 animate-pulse-slow"></div>
-                                    <div class="absolute w-4/5 h-4/5 rounded-full border border-forest-300/40 animate-pulse-slow" style="animation-delay: 0.5s;"></div>
-                                    <div class="absolute w-3/5 h-3/5 rounded-full border border-forest-400/50 animate-pulse-slow" style="animation-delay: 1s;"></div>
-                                    <div class="absolute w-2/5 h-2/5 rounded-full bg-gradient-to-br from-forest-100 to-sage-100 shadow-inner"></div>
-
-                                    <!-- Center icon -->
-                                    <div class="relative z-10 w-24 h-24 rounded-full bg-gradient-to-br from-forest-600 to-forest-700 shadow-xl flex items-center justify-center">
-                                        <i data-lucide="brain" class="h-12 w-12 text-white"></i>
-                                    </div>
-                                </div>
-
-                                <!-- Floating elements around -->
-                                <div class="absolute top-8 left-8 p-3 bg-white rounded-2xl shadow-lg animate-float">
-                                    <i data-lucide="heart" class="h-6 w-6 text-rose-500"></i>
-                                </div>
-                                <div class="absolute top-8 right-8 p-3 bg-white rounded-2xl shadow-lg animate-float" style="animation-delay: 1s;">
-                                    <i data-lucide="sparkles" class="h-6 w-6 text-gold-500"></i>
-                                </div>
-                                <div class="absolute bottom-8 left-8 p-3 bg-white rounded-2xl shadow-lg animate-float" style="animation-delay: 2s;">
-                                    <i data-lucide="moon" class="h-6 w-6 text-indigo-500"></i>
-                                </div>
-                                <div class="absolute bottom-8 right-8 p-3 bg-white rounded-2xl shadow-lg animate-float" style="animation-delay: 1.5s;">
-                                    <i data-lucide="leaf" class="h-6 w-6 text-forest-500"></i>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+    <main id="isi">
+        <!-- PEMBUKA -->
+        <header class="buka">
+            <div class="dalam">
+                <h1><span>Sembuhkan jiwa dengan</span> <span>kekuatan pikiran &amp; iman</span></h1>
+                <div class="antar">
+                    <p>Terapi pikiran dan perasaan di Muara Enim dengan pendekatan <strong>hipnoterapi modern</strong>. Temukan ketenangan jiwa dan lepaskan beban emosional Anda.</p>
+                    <a class="tombol" href="https://wa.me/6285384992323" target="_blank" rel="noopener noreferrer">
+                        <svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>
+                        Konsultasi awal gratis
+                    </a>
                 </div>
             </div>
-        </div>
+            <div class="arus">
+                <canvas aria-hidden="true"></canvas>
+                <span class="label a" aria-hidden="true">pikiran</span>
+                <span class="label b" aria-hidden="true">iman</span>
+                <button class="napas" type="button">
+                    <span aria-live="polite"><b>Coba tenang sebentar</b><small>Latihan napas 1&nbsp;menit</small></span>
+                </button>
+            </div>
+        </header>
 
-        <!-- Scroll indicator -->
-        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-            <a href="#services" class="flex flex-col items-center text-forest-600 hover:text-forest-700 transition-colors">
-                <span class="text-xs font-medium mb-2">Scroll</span>
-                <i data-lucide="chevron-down" class="h-5 w-5"></i>
+        <!-- LAYANAN -->
+        <section id="services" class="layanan bagian" aria-labelledby="services-heading">
+            <div class="dalam">
+                <div class="kepala">
+                    <h2 id="services-heading">Apa yang sedang Anda rasakan?</h2>
+                    <p>Metode terapi yang aman, ilmiah, dan selaras dengan nilai-nilai spiritual untuk membantu Anda mencapai kesejahteraan lahir dan batin.</p>
+                </div>
+                <ul>
+                    <li><a class="keluhan" href="https://wa.me/6285384992323?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20kecemasan%20dan%20stres." target="_blank" rel="noopener noreferrer">
+                        <h3>Kecemasan &amp; stres</h3>
+                        <p>Mengatasi gangguan kecemasan berlebih, panic attack, dan stres akibat tekanan hidup dan pekerjaan.</p>
+                        <span class="ajak"><svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>Bicarakan ini</span>
+                    </a></li>
+                    <li><a class="keluhan" href="https://wa.me/6285384992323?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20trauma%20dan%20luka%20batin." target="_blank" rel="noopener noreferrer">
+                        <h3>Trauma &amp; luka batin</h3>
+                        <p>Menyembuhkan trauma masa lalu, inner child yang terluka, dan melepaskan emosi negatif yang terpendam.</p>
+                        <span class="ajak"><svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>Bicarakan ini</span>
+                    </a></li>
+                    <li><a class="keluhan" href="https://wa.me/6285384992323?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20fobia%20dan%20ketakutan." target="_blank" rel="noopener noreferrer">
+                        <h3>Fobia &amp; ketakutan</h3>
+                        <p>Menghilangkan ketakutan irasional terhadap benda, situasi, atau aktivitas tertentu secara permanen.</p>
+                        <span class="ajak"><svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>Bicarakan ini</span>
+                    </a></li>
+                    <li><a class="keluhan" href="https://wa.me/6285384992323?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20insomnia." target="_blank" rel="noopener noreferrer">
+                        <h3>Insomnia</h3>
+                        <p>Membantu mengembalikan pola tidur alami yang berkualitas agar bangun lebih segar dan berenergi.</p>
+                        <span class="ajak"><svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>Bicarakan ini</span>
+                    </a></li>
+                    <li><a class="keluhan" href="https://wa.me/6285384992323?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20psikosomatis." target="_blank" rel="noopener noreferrer">
+                        <h3>Psikosomatis</h3>
+                        <p>Meringankan keluhan fisik yang disebabkan oleh pikiran seperti maag, migrain, dan nyeri kronis.</p>
+                        <span class="ajak"><svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>Bicarakan ini</span>
+                    </a></li>
+                    <li><a class="keluhan" href="https://wa.me/6285384992323?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20pengembangan%20diri." target="_blank" rel="noopener noreferrer">
+                        <h3>Pengembangan diri</h3>
+                        <p>Meningkatkan kepercayaan diri, fokus belajar, motivasi, dan kemampuan public speaking.</p>
+                        <span class="ajak"><svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>Bicarakan ini</span>
+                    </a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- TERAPIS -->
+        <section id="profile" class="terapis bagian" aria-labelledby="profile-heading">
+            <div class="dalam">
+                <div class="potret">
+                    <img src="images/abdulah-hubai.webp" width="900" height="900" loading="lazy" alt="Abdulah Hubai CHt CCH CI - Hipnoterapis profesional bersertifikat NGH-USA di Muara Enim Sumatera Selatan">
+                </div>
+                <div class="isi">
+                    <h2 id="profile-heading">Abdulah Hubai</h2>
+                    <p>Mendedikasikan diri untuk membantu masyarakat Muara Enim dan sekitarnya melalui pendekatan <strong>hipnoterapi modern</strong>. Beliau percaya bahwa kesembuhan sejati datang ketika pikiran, perasaan, dan spiritualitas berjalan selaras.</p>
+                    <dl class="gelar">
+                        <div><dt>CHt</dt><dd><b>Certified Hypnotherapist</b>Sertifikasi kompetensi dasar hipnoterapi</dd></div>
+                        <div><dt>CCH</dt><dd><b>Certified Consulting Hypnotist</b>Sertifikasi lanjutan dari NGH-USA (National Guild of Hypnotists)</dd></div>
+                        <div><dt>CI</dt><dd><b>Certified Instructor</b>Instruktur bersertifikat yang berwenang mengajarkan hipnoterapi</dd></div>
+                    </dl>
+                    <p>Dengan pengalaman bertahun-tahun, Bapak Abdulah Hubai menggabungkan teknik klinis modern dengan kenyamanan pendekatan personal yang mengedepankan <em>akhlakul karimah</em>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEGALITAS -->
+        <section id="legal" class="legal bagian" aria-labelledby="legal-heading">
+            <div class="dalam">
+                <div class="kepala">
+                    <h2 id="legal-heading">Terdaftar dan resmi</h2>
+                    <p>Praktik kami terdaftar secara resmi dan diakui oleh pemerintah Indonesia.</p>
+                </div>
+                <dl class="berkas">
+                    <div><dt>STPT</dt><dd><b>400.7.16/187/Dinkes-II/II/2026</b><span>Surat Tanda Terdaftar Penyehat Tradisional, Dinas Kesehatan Kabupaten Muara Enim, Provinsi Sumatera Selatan</span></dd></div>
+                    <div><dt>NIB</dt><dd><b>1511220129811</b><span>Nomor Induk Berusaha, terdaftar resmi</span></dd></div>
+                    <div><dt>KBLI</dt><dd><b>86902</b><span>Aktivitas Pelayanan Kesehatan Tradisional. Diakui sebagai bagian dari pengobatan komplementer yang sah di Indonesia.</span></dd></div>
+                    <div><dt>Akta notaris</dt><dd><b>No. 03</b><span>Tanggal 04 April 1995</span><b>No. 06</b><span>Tanggal 04 September 2021</span></dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- TANYA JAWAB -->
+        <section id="faq" class="tanya bagian" aria-labelledby="faq-heading">
+            <div class="dalam">
+                <h2 id="faq-heading">Yang sering ditanyakan</h2>
+                <div>
+                    <details open>
+                        <summary>Apa itu hipnoterapi dan apakah aman?</summary>
+                        <p>Hipnoterapi adalah metode terapi yang menggunakan kondisi relaksasi mendalam (trance) untuk mengakses pikiran bawah sadar. Metode ini 100% aman karena Anda tetap sadar dan memiliki kontrol penuh. Tidak ada efek samping negatif, karena menggunakan potensi alami pikiran manusia.</p>
+                    </details>
+                    <details>
+                        <summary>Berapa kali sesi yang dibutuhkan untuk sembuh?</summary>
+                        <p>Jumlah sesi bervariasi tergantung kompleksitas masalah. Beberapa kasus ringan seperti phobia sederhana bisa selesai dalam 1-3 sesi. Untuk kasus yang lebih kompleks seperti trauma mendalam, mungkin diperlukan 5-8 sesi. Setiap individu berbeda dan kami akan mengevaluasi perkembangan setiap sesi.</p>
+                    </details>
+                    <details>
+                        <summary>Bagaimana cara mendaftar sesi konsultasi?</summary>
+                        <p>Anda dapat menghubungi kami melalui WhatsApp di nomor +62 853-8499-2323 untuk menjadwalkan sesi konsultasi awal. Konsultasi awal bersifat gratis untuk memahami keluhan Anda dan menjelaskan proses terapi yang akan dilakukan.</p>
+                    </details>
+                    <details>
+                        <summary>Apakah privasi klien dijaga dengan baik?</summary>
+                        <p>Ya, kami sangat menjaga kerahasiaan klien. Semua informasi yang Anda bagikan selama sesi terapi bersifat rahasia dan tidak akan dibagikan kepada pihak manapun tanpa izin Anda. Ruang terapi kami juga didesain untuk memberikan privasi maksimal.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section id="contact" class="kontak bagian" aria-labelledby="contact-heading">
+            <div class="dalam">
+                <div>
+                    <h2 id="contact-heading">Mulai dengan bercerita</h2>
+                    <dl>
+                        <div><dt>Alamat praktik</dt><dd>Jl. Perwira Gg. Bangau No. 45, Kelurahan Pasar 1, Muara Enim, Sumatera Selatan</dd></div>
+                        <div><dt>Telepon / WhatsApp</dt><dd><a class="taut" href="tel:+6285384992323">+62 853-8499-2323</a></dd></div>
+                        <div><dt>Jam operasional <span class="status" hidden></span></dt><dd>Senin sampai Kamis, 07.00 - 15.30 WIB<small>Di luar jam itu bisa dengan perjanjian.</small></dd></div>
+                    </dl>
+                    <a class="tombol" href="https://wa.me/6285384992323" target="_blank" rel="noopener noreferrer">
+                        <svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>
+                        Hubungi via WhatsApp
+                    </a>
+                </div>
+                <a class="peta" href="https://maps.app.goo.gl/2DrVTVFzdm8s6oHcA" target="_blank" rel="noopener noreferrer">
+                    <img src="images/lokasi-peta.webp" width="838" height="474" loading="lazy" alt="Lokasi praktik Akhlakul Karimah Hipnoterapi di Muara Enim Sumatera Selatan">
+                    <span>Petunjuk arah di Google Maps</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- KAKI -->
+    <footer class="kaki">
+        <div class="dalam">
+            <a class="merek" href="#">
+                <img src="images/logo-160.webp" width="160" height="160" alt="" loading="lazy">
+                Akhlakul Karimah<br>Hipnoterapi
             </a>
-        </div>
-    </header>
-
-    <!-- SERVICES -->
-    <section id="services" class="py-24 lg:py-32 relative overflow-hidden" aria-labelledby="services-heading">
-        <!-- Background -->
-        <div class="absolute inset-0 bg-gradient-to-b from-cream-50 via-white to-sage-50"></div>
-        <div class="absolute inset-0 geometric-pattern opacity-30"></div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto reveal">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-forest-100 text-forest-700 text-sm font-semibold tracking-wide uppercase mb-4">Layanan Kami</span>
-                <h2 id="services-heading" class="font-serif text-4xl sm:text-5xl font-bold text-forest-900">
-                    Solusi untuk Kesehatan <span class="text-gold-600">Mental</span> Anda
-                </h2>
-                <p class="mt-6 text-lg text-forest-700/70 leading-relaxed">
-                    Metode terapi yang aman, ilmiah, dan selaras dengan nilai-nilai spiritual untuk membantu Anda mencapai kesejahteraan lahir dan batin.
-                </p>
-            </div>
-
-            <div class="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-                <!-- Service 1 -->
-                <div class="reveal reveal-delay-1">
-                    <div class="service-card bg-white rounded-2xl p-8 h-full border border-sage-100 shadow-sm hover:border-forest-200">
-                        <div class="service-icon w-16 h-16 rounded-2xl bg-gradient-to-br from-forest-600 to-forest-700 flex items-center justify-center shadow-lg shadow-forest-600/20">
-                            <i data-lucide="cloud-rain" class="h-8 w-8 text-white"></i>
-                        </div>
-                        <h3 class="mt-6 text-xl font-serif font-bold text-forest-900">Kecemasan & Stress</h3>
-                        <p class="mt-4 text-forest-700/70 leading-relaxed">Mengatasi gangguan kecemasan berlebih, panic attack, dan stress akibat tekanan hidup dan pekerjaan.</p>
-                    </div>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="reveal reveal-delay-2">
-                    <div class="service-card bg-white rounded-2xl p-8 h-full border border-sage-100 shadow-sm hover:border-forest-200">
-                        <div class="service-icon w-16 h-16 rounded-2xl bg-gradient-to-br from-rose-500 to-rose-600 flex items-center justify-center shadow-lg shadow-rose-500/20">
-                            <i data-lucide="heart" class="h-8 w-8 text-white"></i>
-                        </div>
-                        <h3 class="mt-6 text-xl font-serif font-bold text-forest-900">Trauma & Luka Batin</h3>
-                        <p class="mt-4 text-forest-700/70 leading-relaxed">Menyembuhkan trauma masa lalu, inner child yang terluka, dan melepaskan emosi negatif yang terpendam.</p>
-                    </div>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="reveal reveal-delay-3">
-                    <div class="service-card bg-white rounded-2xl p-8 h-full border border-sage-100 shadow-sm hover:border-forest-200">
-                        <div class="service-icon w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/20">
-                            <i data-lucide="shield-off" class="h-8 w-8 text-white"></i>
-                        </div>
-                        <h3 class="mt-6 text-xl font-serif font-bold text-forest-900">Phobia & Ketakutan</h3>
-                        <p class="mt-4 text-forest-700/70 leading-relaxed">Menghilangkan ketakutan irasional terhadap benda, situasi, atau aktivitas tertentu secara permanen.</p>
-                    </div>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="reveal reveal-delay-4">
-                    <div class="service-card bg-white rounded-2xl p-8 h-full border border-sage-100 shadow-sm hover:border-forest-200">
-                        <div class="service-icon w-16 h-16 rounded-2xl bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-500/20">
-                            <i data-lucide="moon" class="h-8 w-8 text-white"></i>
-                        </div>
-                        <h3 class="mt-6 text-xl font-serif font-bold text-forest-900">Insomnia</h3>
-                        <p class="mt-4 text-forest-700/70 leading-relaxed">Membantu mengembalikan pola tidur alami yang berkualitas agar bangun lebih segar dan berenergi.</p>
-                    </div>
-                </div>
-
-                <!-- Service 5 -->
-                <div class="reveal reveal-delay-5">
-                    <div class="service-card bg-white rounded-2xl p-8 h-full border border-sage-100 shadow-sm hover:border-forest-200">
-                        <div class="service-icon w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500 to-purple-600 flex items-center justify-center shadow-lg shadow-purple-500/20">
-                            <i data-lucide="activity" class="h-8 w-8 text-white"></i>
-                        </div>
-                        <h3 class="mt-6 text-xl font-serif font-bold text-forest-900">Psikosomatis</h3>
-                        <p class="mt-4 text-forest-700/70 leading-relaxed">Meringankan keluhan fisik yang disebabkan oleh pikiran seperti maag, migrain, dan nyeri kronis.</p>
-                    </div>
-                </div>
-
-                <!-- Service 6 -->
-                <div class="reveal reveal-delay-6">
-                    <div class="service-card bg-white rounded-2xl p-8 h-full border border-sage-100 shadow-sm hover:border-forest-200">
-                        <div class="service-icon w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-500 to-gold-600 flex items-center justify-center shadow-lg shadow-gold-500/20">
-                            <i data-lucide="rocket" class="h-8 w-8 text-white"></i>
-                        </div>
-                        <h3 class="mt-6 text-xl font-serif font-bold text-forest-900">Pengembangan Diri</h3>
-                        <p class="mt-4 text-forest-700/70 leading-relaxed">Meningkatkan kepercayaan diri, fokus belajar, motivasi, dan kemampuan public speaking.</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- PROFILE -->
-    <section id="profile" class="py-24 lg:py-32 relative overflow-hidden" aria-labelledby="profile-heading">
-        <!-- Background -->
-        <div class="absolute inset-0 bg-gradient-to-br from-forest-900 via-forest-800 to-forest-900"></div>
-        <div class="absolute inset-0 star-pattern"></div>
-
-        <!-- Decorative elements -->
-        <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-gold-500/5 to-transparent"></div>
-        <div class="absolute bottom-0 left-0 w-96 h-96 bg-forest-600/20 rounded-full blur-3xl"></div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-2 gap-16 items-center">
-
-                <!-- Left: Image -->
-                <div class="reveal">
-                    <div class="relative">
-                        <!-- Decorative frame -->
-                        <div class="absolute -inset-4 bg-gradient-to-br from-gold-400/20 to-transparent rounded-3xl blur-xl"></div>
-
-                        <div class="relative bg-gradient-to-br from-forest-700/50 to-forest-800/50 backdrop-blur-sm rounded-3xl p-6 border border-forest-600/30">
-                            <div class="arabesque-pattern absolute inset-0 rounded-3xl opacity-50"></div>
-
-                            <div class="relative aspect-[3/4] max-w-sm mx-auto overflow-hidden rounded-2xl">
-                                <img src="images/abdulah_hubai.png" alt="Abdulah Hubai CHt CCH CI - Hipnoterapis profesional bersertifikat NGH-USA di Muara Enim Sumatera Selatan" class="w-full h-full object-contain" loading="lazy" />
-                            </div>
-
-                            <!-- Certification badge -->
-                            <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl p-4 shadow-xl">
-                                <div class="flex items-center space-x-3">
-                                    <div class="w-12 h-12 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
-                                        <i data-lucide="award" class="h-6 w-6 text-white"></i>
-                                    </div>
-                                    <div>
-                                        <p class="text-xs text-gray-500 uppercase tracking-wider">Sertifikasi</p>
-                                        <p class="font-bold text-forest-800">NGH-USA</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right: Content -->
-                <div class="reveal reveal-delay-2">
-                    <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/20 text-gold-300 text-sm font-semibold tracking-wide uppercase mb-4">Tentang Terapis</span>
-
-                    <h2 id="profile-heading" class="font-serif text-4xl sm:text-5xl font-bold text-white leading-tight">
-                        Abdulah Hubai
-                        <span class="block text-2xl sm:text-3xl text-gold-400 mt-2">CHt, CCH, CI</span>
-                    </h2>
-
-                    <p class="mt-6 text-lg text-forest-100/80 leading-relaxed">
-                        Mendedikasikan diri untuk membantu masyarakat Muara Enim dan sekitarnya melalui pendekatan <strong class="text-white">Hipnoterapi Modern</strong>. Beliau percaya bahwa kesembuhan sejati datang ketika pikiran, perasaan, dan spiritualitas berjalan selaras.
-                    </p>
-
-                    <div class="mt-10 space-y-4">
-                        <h4 class="text-lg font-semibold text-gold-400">Kualifikasi Profesional</h4>
-
-                        <div class="space-y-3">
-                            <div class="flex items-start space-x-4 p-4 rounded-xl bg-forest-800/50 border border-forest-700/50">
-                                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-gold-500/20 flex items-center justify-center">
-                                    <i data-lucide="badge-check" class="h-5 w-5 text-gold-400"></i>
-                                </div>
-                                <div>
-                                    <p class="font-semibold text-white">CHt - Certified Hypnotherapist</p>
-                                    <p class="text-sm text-forest-200/70">Sertifikasi kompetensi dasar hipnoterapi</p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start space-x-4 p-4 rounded-xl bg-forest-800/50 border border-forest-700/50">
-                                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-gold-500/20 flex items-center justify-center">
-                                    <i data-lucide="badge-check" class="h-5 w-5 text-gold-400"></i>
-                                </div>
-                                <div>
-                                    <p class="font-semibold text-white">CCH - Certified Consulting Hypnotist</p>
-                                    <p class="text-sm text-forest-200/70">Sertifikasi lanjutan dari NGH-USA (National Guild of Hypnotists)</p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start space-x-4 p-4 rounded-xl bg-forest-800/50 border border-forest-700/50">
-                                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-gold-500/20 flex items-center justify-center">
-                                    <i data-lucide="badge-check" class="h-5 w-5 text-gold-400"></i>
-                                </div>
-                                <div>
-                                    <p class="font-semibold text-white">CI - Certified Instructor</p>
-                                    <p class="text-sm text-forest-200/70">Instruktur bersertifikat yang berwenang mengajarkan hipnoterapi</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <p class="mt-8 text-forest-100/80 leading-relaxed">
-                        Dengan pengalaman bertahun-tahun, Bapak Abdulah Hubai menggabungkan teknik klinis modern dengan kenyamanan pendekatan personal yang mengedepankan <em class="text-gold-300">akhlakul karimah</em>.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- LEGAL -->
-    <section id="legal" class="py-24 lg:py-32 relative overflow-hidden" aria-labelledby="legal-heading">
-        <!-- Background -->
-        <div class="absolute inset-0 bg-gradient-to-br from-cream-100 via-white to-sage-50"></div>
-        <div class="absolute inset-0 geometric-pattern opacity-40"></div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto reveal">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-forest-100 text-forest-700 text-sm font-semibold tracking-wide uppercase mb-4">Legalitas</span>
-                <h2 id="legal-heading" class="font-serif text-4xl sm:text-5xl font-bold text-forest-900">
-                    Terdaftar & <span class="text-gold-600">Resmi</span>
-                </h2>
-                <p class="mt-6 text-lg text-forest-700/70 leading-relaxed">
-                    Praktik kami terdaftar secara resmi dan diakui oleh pemerintah Indonesia.
-                </p>
-            </div>
-
-            <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-2 gap-8">
-
-                <!-- Legal 1 -->
-                <div class="reveal reveal-delay-1">
-                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-sage-100 hover:shadow-xl transition-shadow duration-300">
-                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-forest-500 to-forest-600 flex items-center justify-center shadow-lg shadow-forest-500/20 mb-6">
-                            <i data-lucide="file-text" class="h-7 w-7 text-white"></i>
-                        </div>
-                        <h3 class="text-xl font-serif font-bold text-forest-900">Akta Notaris</h3>
-                        <div class="mt-4 space-y-3">
-                            <div class="p-3 bg-sage-50 rounded-lg">
-                                <p class="text-sm text-forest-600"><strong>No. 03</strong></p>
-                                <p class="text-xs text-forest-500">Tanggal 04 April 1995</p>
-                            </div>
-                            <div class="p-3 bg-sage-50 rounded-lg">
-                                <p class="text-sm text-forest-600"><strong>No. 06</strong></p>
-                                <p class="text-xs text-forest-500">Tanggal 04 September 2021</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Legal 2 -->
-                <div class="reveal reveal-delay-2">
-                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-sage-100 hover:shadow-xl transition-shadow duration-300">
-                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-500 to-gold-600 flex items-center justify-center shadow-lg shadow-gold-500/20 mb-6">
-                            <i data-lucide="award" class="h-7 w-7 text-white"></i>
-                        </div>
-                        <h3 class="text-xl font-serif font-bold text-forest-900">KBLI 86902</h3>
-                        <p class="mt-4 text-forest-700/70 leading-relaxed">
-                            Aktivitas Pelayanan Kesehatan Tradisional. Diakui sebagai bagian dari pengobatan komplementer yang sah di Indonesia.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Legal 3 -->
-                <div class="reveal reveal-delay-3">
-                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-sage-100 hover:shadow-xl transition-shadow duration-300">
-                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sage-500 to-sage-600 flex items-center justify-center shadow-lg shadow-sage-500/20 mb-6">
-                            <i data-lucide="shield-check" class="h-7 w-7 text-white"></i>
-                        </div>
-                        <h3 class="text-xl font-serif font-bold text-forest-900">NIB (Nomor Induk Berusaha)</h3>
-                        <div class="mt-4 p-4 bg-forest-50 rounded-xl border border-forest-100">
-                            <p class="text-2xl font-mono font-bold text-forest-800 tracking-wider">151122019811</p>
-                            <p class="mt-1 text-xs text-forest-600 flex items-center">
-                                <i data-lucide="check-circle" class="h-3 w-3 mr-1"></i>
-                                Terdaftar Resmi
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Legal 4 -->
-                <div class="reveal reveal-delay-4">
-                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-sage-100 hover:shadow-xl transition-shadow duration-300">
-                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-500/20 mb-6">
-                            <i data-lucide="file-check" class="h-7 w-7 text-white"></i>
-                        </div>
-                        <h3 class="text-xl font-serif font-bold text-forest-900">STPT</h3>
-                        <p class="mt-2 text-sm text-forest-700/70">Surat Tanda Terdaftar Penyehat Tradisional</p>
-                        <div class="mt-4 p-4 bg-forest-50 rounded-xl border border-forest-100">
-                            <p class="text-lg font-mono font-bold text-forest-800 tracking-wider">400.7.16/187/Dinkes-II/II/2026</p>
-                            <p class="mt-1 text-xs text-forest-600 flex items-center">
-                                <i data-lucide="check-circle" class="h-3 w-3 mr-1"></i>
-                                Terdaftar di Dinas Kesehatan Kabupaten Muara Enim, Provinsi Sumatera Selatan
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" class="py-24 lg:py-32 relative overflow-hidden" aria-labelledby="faq-heading">
-        <!-- Background -->
-        <div class="absolute inset-0 bg-gradient-to-b from-white via-sage-50 to-cream-50"></div>
-
-        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center reveal">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-forest-100 text-forest-700 text-sm font-semibold tracking-wide uppercase mb-4">FAQ</span>
-                <h2 id="faq-heading" class="font-serif text-4xl sm:text-5xl font-bold text-forest-900">
-                    Pertanyaan <span class="text-gold-600">Umum</span>
-                </h2>
-                <p class="mt-6 text-lg text-forest-700/70 leading-relaxed">
-                    Temukan jawaban untuk pertanyaan yang sering diajukan tentang hipnoterapi.
-                </p>
-            </div>
-
-            <div class="mt-12 space-y-4">
-
-                <!-- FAQ 1 -->
-                <div class="faq-item reveal reveal-delay-1 bg-white rounded-2xl border border-sage-100 shadow-sm overflow-hidden">
-                    <button class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between hover:bg-sage-50 transition-colors">
-                        <span class="font-semibold text-forest-900">Apa itu hipnoterapi dan apakah aman?</span>
-                        <i data-lucide="chevron-down" class="faq-icon h-5 w-5 text-forest-500"></i>
-                    </button>
-                    <div class="faq-content px-6 text-forest-700/80 leading-relaxed">
-                        Hipnoterapi adalah metode terapi yang menggunakan kondisi relaksasi mendalam (trance) untuk mengakses pikiran bawah sadar. Metode ini 100% aman karena Anda tetap sadar dan memiliki kontrol penuh. Tidak ada efek samping negatif, karena menggunakan potensi alami pikiran manusia.
-                    </div>
-                </div>
-
-                <!-- FAQ 2 -->
-                <div class="faq-item reveal reveal-delay-2 bg-white rounded-2xl border border-sage-100 shadow-sm overflow-hidden">
-                    <button class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between hover:bg-sage-50 transition-colors">
-                        <span class="font-semibold text-forest-900">Berapa kali sesi yang dibutuhkan untuk sembuh?</span>
-                        <i data-lucide="chevron-down" class="faq-icon h-5 w-5 text-forest-500"></i>
-                    </button>
-                    <div class="faq-content px-6 text-forest-700/80 leading-relaxed">
-                        Jumlah sesi bervariasi tergantung kompleksitas masalah. Beberapa kasus ringan seperti phobia sederhana bisa selesai dalam 1-3 sesi. Untuk kasus yang lebih kompleks seperti trauma mendalam, mungkin diperlukan 5-8 sesi. Setiap individu berbeda dan kami akan mengevaluasi perkembangan setiap sesi.
-                    </div>
-                </div>
-
-                <!-- FAQ 3 -->
-                <div class="faq-item reveal reveal-delay-3 bg-white rounded-2xl border border-sage-100 shadow-sm overflow-hidden">
-                    <button class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between hover:bg-sage-50 transition-colors">
-                        <span class="font-semibold text-forest-900">Bagaimana cara mendaftar sesi konsultasi?</span>
-                        <i data-lucide="chevron-down" class="faq-icon h-5 w-5 text-forest-500"></i>
-                    </button>
-                    <div class="faq-content px-6 text-forest-700/80 leading-relaxed">
-                        Anda dapat menghubungi kami melalui WhatsApp di nomor +62 853-8499-2323 untuk menjadwalkan sesi konsultasi awal. Konsultasi awal bersifat gratis untuk memahami keluhan Anda dan menjelaskan proses terapi yang akan dilakukan.
-                    </div>
-                </div>
-
-                <!-- FAQ 4 -->
-                <div class="faq-item reveal reveal-delay-4 bg-white rounded-2xl border border-sage-100 shadow-sm overflow-hidden">
-                    <button class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between hover:bg-sage-50 transition-colors">
-                        <span class="font-semibold text-forest-900">Apakah privasi klien dijaga dengan baik?</span>
-                        <i data-lucide="chevron-down" class="faq-icon h-5 w-5 text-forest-500"></i>
-                    </button>
-                    <div class="faq-content px-6 text-forest-700/80 leading-relaxed">
-                        Ya, kami sangat menjaga kerahasiaan klien. Semua informasi yang Anda bagikan selama sesi terapi bersifat rahasia dan tidak akan dibagikan kepada pihak manapun tanpa izin Anda. Ruang terapi kami juga didesain untuk memberikan privasi maksimal.
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="py-24 lg:py-32 relative overflow-hidden" aria-labelledby="contact-heading">
-        <!-- Background -->
-        <div class="absolute inset-0 bg-gradient-to-br from-forest-900 via-forest-800 to-forest-950"></div>
-        <div class="absolute inset-0 arabesque-pattern opacity-30"></div>
-
-        <!-- Decorative -->
-        <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-cream-50 to-transparent"></div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
-            <div class="text-center max-w-3xl mx-auto reveal">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/20 text-gold-300 text-sm font-semibold tracking-wide uppercase mb-4">Hubungi Kami</span>
-                <h2 id="contact-heading" class="font-serif text-4xl sm:text-5xl font-bold text-white">
-                    Mulai Perjalanan <span class="text-gold-400">Kesembuhan</span> Anda
-                </h2>
-                <p class="mt-6 text-lg text-forest-100/80 leading-relaxed">
-                    Siap untuk perubahan positif? Jadwalkan konsultasi Anda hari ini.
-                </p>
-            </div>
-
-            <div class="mt-16 grid lg:grid-cols-2 gap-12">
-                <!-- Info Card -->
-                <div class="reveal reveal-delay-1">
-                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/10">
-                        <h3 class="text-2xl font-serif font-bold text-white mb-8">Akhlakul Karimah Hipnoterapi</h3>
-
-                        <div class="space-y-6">
-                            <div class="flex items-start">
-                                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-forest-700/50 flex items-center justify-center">
-                                    <i data-lucide="map-pin" class="h-6 w-6 text-gold-400"></i>
-                                </div>
-                                <div class="ml-4">
-                                    <p class="text-sm text-gold-300 uppercase tracking-wider mb-1">Alamat Praktik</p>
-                                    <p class="text-white/90">Jl. Perwira Gg. Bangau No. 45, Kelurahan Pasar 1, Muara Enim, Sumatera Selatan</p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start">
-                                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-forest-700/50 flex items-center justify-center">
-                                    <i data-lucide="phone" class="h-6 w-6 text-gold-400"></i>
-                                </div>
-                                <div class="ml-4">
-                                    <p class="text-sm text-gold-300 uppercase tracking-wider mb-1">Telepon / WhatsApp</p>
-                                    <p class="text-white/90 text-lg font-semibold">+62 853-8499-2323</p>
-                                    <a href="https://wa.me/6285384992323" class="inline-flex items-center mt-2 text-gold-400 hover:text-gold-300 font-medium transition-colors">
-                                        Chat via WhatsApp
-                                        <i data-lucide="arrow-right" class="ml-2 h-4 w-4"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start">
-                                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-forest-700/50 flex items-center justify-center">
-                                    <i data-lucide="clock" class="h-6 w-6 text-gold-400"></i>
-                                </div>
-                                <div class="ml-4">
-                                    <p class="text-sm text-gold-300 uppercase tracking-wider mb-1">Jam Operasional</p>
-                                    <p class="text-white/90">Senin - Kamis: 07:00 - 15:30</p>
-                                    <p class="text-forest-200/60 text-sm mt-1">*Diluar jam bisa dengan perjanjian</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- CTA Button -->
-                        <div class="mt-10">
-                            <a href="https://wa.me/6285384992323" class="group flex items-center justify-center w-full px-8 py-4 bg-gradient-to-r from-green-500 to-green-600 text-white text-lg font-semibold rounded-2xl shadow-xl shadow-green-500/30 hover:shadow-2xl hover:shadow-green-500/40 transition-all duration-300 transform hover:scale-[1.02]">
-                                <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                                Hubungi via WhatsApp
-                                <i data-lucide="arrow-right" class="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Map -->
-                <div class="reveal reveal-delay-2">
-                    <div class="relative h-full min-h-[400px] rounded-3xl overflow-hidden shadow-2xl group">
-                        <img src="images/lokasi_google_map.png" alt="Lokasi praktik Akhlakul Karimah Hipnoterapi di Muara Enim Sumatera Selatan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-forest-900/80 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-0 left-0 right-0 p-6">
-                            <div class="bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-lg">
-                                <div class="flex items-center justify-between">
-                                    <div>
-                                        <p class="font-semibold text-forest-800">Lihat di Google Maps</p>
-                                        <p class="text-sm text-forest-600/70">Klik untuk petunjuk arah</p>
-                                    </div>
-                                    <div class="w-10 h-10 rounded-full bg-forest-600 flex items-center justify-center">
-                                        <i data-lucide="navigation" class="h-5 w-5 text-white"></i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <a href="https://maps.app.goo.gl/2DrVTVFzdm8s6oHcA" target="_blank" rel="noopener noreferrer" class="absolute inset-0 z-10" aria-label="Buka di Google Maps"></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="bg-forest-950 border-t border-forest-800/50">
-        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-3 gap-8 items-center">
-                <!-- Logo -->
-                <div class="flex items-center justify-center md:justify-start">
-                    <img src="images/logo.png" alt="Logo AKH" class="h-10 w-10 mr-3 opacity-80">
-                    <div>
-                        <p class="font-serif font-bold text-white">Akhlakul Karimah</p>
-                        <p class="text-xs text-forest-400">Hipnoterapi Modern</p>
-                    </div>
-                </div>
-
-                <!-- Social Media -->
-                <div class="flex items-center justify-center space-x-4">
-                    <a href="https://www.youtube.com/@abdulahhubai6152" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest-800/50 hover:bg-red-600 flex items-center justify-center transition-colors duration-300" aria-label="YouTube">
-                        <i data-lucide="youtube" class="h-5 w-5 text-forest-300 hover:text-white"></i>
-                    </a>
-                    <a href="https://www.facebook.com/Akhalakulkarimahhipnoterapi" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest-800/50 hover:bg-blue-600 flex items-center justify-center transition-colors duration-300" aria-label="Facebook">
-                        <i data-lucide="facebook" class="h-5 w-5 text-forest-300 hover:text-white"></i>
-                    </a>
-                    <a href="https://www.instagram.com/hypno_terapy_motivasi/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest-800/50 hover:bg-pink-600 flex items-center justify-center transition-colors duration-300" aria-label="Instagram">
-                        <i data-lucide="instagram" class="h-5 w-5 text-forest-300 hover:text-white"></i>
-                    </a>
-                    <a href="https://www.tiktok.com/@hubai_10_68_motivasi?lang=en" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest-800/50 hover:bg-gray-800 flex items-center justify-center transition-colors duration-300" aria-label="TikTok">
-                        <svg class="h-5 w-5 text-forest-300" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.73a8.19 8.19 0 004.76 1.52v-3.4a4.85 4.85 0 01-1-.16z"/></svg>
-                    </a>
-                </div>
-
-                <!-- Terapis -->
-                <div class="text-center md:text-right">
-                    <p class="text-forest-300 text-sm">Abdulah Hubai, CHt, CCH, CI</p>
-                    <p class="text-forest-500 text-xs mt-1">Certified Hypnotherapist & Instructor</p>
-                </div>
-            </div>
-
-            <!-- Copyright -->
-            <div class="mt-8 pt-8 border-t border-forest-800/50 text-center">
-                <p class="text-forest-400 text-sm">
-                    &copy; <span id="year"></span> AKH Muara Enim. Hak Cipta Dilindungi.
-                </p>
-            </div>
+            <ul>
+                <li><a href="https://www.youtube.com/@abdulahhubai6152" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.facebook.com/Akhalakulkarimahhipnoterapi" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                <li><a href="https://www.instagram.com/hypno_terapy_motivasi/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                <li><a href="https://www.tiktok.com/@hubai_10_68_motivasi?lang=en" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            </ul>
+            <p>&copy; <span id="year">2026</span> AKH Muara Enim. Hak Cipta Dilindungi.</p>
         </div>
     </footer>
 
-    <!-- FLOATING WHATSAPP BUTTON -->
-    <a href="https://wa.me/6285384992323" target="_blank" rel="noopener noreferrer" class="wa-pulse fixed bottom-6 right-6 z-50 w-16 h-16 bg-green-500 hover:bg-green-600 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 transform hover:scale-110" aria-label="Chat WhatsApp">
-        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <a class="wa" href="https://wa.me/6285384992323" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp">
+        <svg class="ikon" aria-hidden="true"><use href="#i-wa"/></svg>
     </a>
 
-    <!-- SCROLL TO TOP BUTTON -->
-    <button id="scroll-to-top" aria-label="Kembali ke atas" class="fixed bottom-6 right-24 z-50 w-12 h-12 bg-forest-600 hover:bg-forest-700 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 opacity-0 invisible flex items-center justify-center">
-        <i data-lucide="chevron-up" class="h-6 w-6"></i>
-    </button>
-
-    <!-- MAIN SCRIPT -->
     <script>
-        // Initialize Year
-        document.getElementById('year').textContent = new Date().getFullYear();
+    (() => {
+        const $ = s => document.querySelector(s);
+        const diam = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        $('#year').textContent = new Date().getFullYear();
 
-        // Mobile Menu Logic
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
+        // Menu ponsel
+        const menu = $('#menu'), tombolMenu = $('.menu');
+        const aturMenu = buka => { menu.classList.toggle('terbuka', buka); tombolMenu.setAttribute('aria-expanded', buka); tombolMenu.textContent = buka ? 'Tutup' : 'Menu'; };
+        tombolMenu.addEventListener('click', () => aturMenu(!menu.classList.contains('terbuka')));
+        menu.addEventListener('click', e => { if (e.target.closest('a')) aturMenu(false); });
+        addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('terbuka')) { aturMenu(false); tombolMenu.focus(); } });
 
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        const saatGulir = () => { $('.nav').classList.toggle('turun', scrollY > 8); $('.wa').classList.toggle('tampil', scrollY > innerHeight * .7); };
+        addEventListener('scroll', saatGulir, { passive: true }); saatGulir();
 
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
+        // Status buka (WIB, Senin-Kamis 07.00-15.30)
+        const wib = new Date(Date.now() + 7 * 36e5), menit = wib.getUTCHours() * 60 + wib.getUTCMinutes(), hari = wib.getUTCDay();
+        if (hari >= 1 && hari <= 4 && menit >= 420 && menit < 930) {
+            const s = $('.status'); s.textContent = '(sedang buka)'; s.classList.add('buka-kini'); s.hidden = false;
+        }
 
-        // Initialize Lucide Icons
-        lucide.createIcons();
+        // Dua arus: bergejolak di kiri, menyatu dan tenang di kanan
+        const arus = $('.arus'), kanvas = $('.arus canvas'), c = kanvas.getContext('2d');
+        let L = 0, T = 0, gejolak = diam ? .8 : 2.1, tujuan = .8, lebar = 1, lebarTujuan = 1, terlihat = true, jalan = 0, lalu = 0, t = 0;
+        const N = 36, M = N / 2;
+        const halus = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
 
-        // Scroll to Top Button Logic
-        const scrollToTopBtn = document.getElementById('scroll-to-top');
-
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 500) {
-                scrollToTopBtn.classList.remove('opacity-0', 'invisible');
-                scrollToTopBtn.classList.add('opacity-100', 'visible');
-            } else {
-                scrollToTopBtn.classList.remove('opacity-100', 'visible');
-                scrollToTopBtn.classList.add('opacity-0', 'invisible');
+        const gambar = () => {
+            c.clearRect(0, 0, L, T);
+            const langkah = Math.max(5, L / 220), sempit = L < 700, amp = Math.min(T * .15, 62) * gejolak;
+            const warna = ['#0a68ab', '#f4911e'].map(w => { const g = c.createLinearGradient(0, 0, L, 0); g.addColorStop(.12, w); g.addColorStop(.8, '#0b2e3a'); return g; });
+            c.lineWidth = sempit ? 1.1 : 1.4;
+            for (let i = 0; i < N; i++) {
+                const b = i % 2, k = i >> 1, p = k / (M - 1) - .5;
+                const kiri = T * (b ? .72 : .25) + p * T * .24;
+                const kanan = T * .5 + (i / (N - 1) - .5) * T * .42 * lebar;
+                c.strokeStyle = warna[b]; c.beginPath();
+                for (let x = -langkah; x <= L + langkah; x += langkah) {
+                    const u = x / L, m = halus(.12, .74, u), s = sempit ? .55 : 1;
+                    const riak = Math.sin(u * 8 * s + t * .55 + k * .17 + b * 2.4) * .62 + Math.sin(u * 17 * s - t * .8 + k * .31 + b) * .3 + Math.sin(u * 29 * s + t * 1.2 + k * .52) * .16;
+                    const y = kiri + (kanan - kiri) * m + riak * amp * Math.pow(1 - m, 1.15) + Math.sin(u * 5 + t * .5 + i * .05) * T * .008;
+                    c.lineTo(x, y);
+                }
+                c.stroke();
             }
-        });
-
-        scrollToTopBtn.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-
-        // Scroll Reveal Animation
-        const revealElements = document.querySelectorAll('.reveal');
-
-        const revealOnScroll = () => {
-            revealElements.forEach(el => {
-                const elementTop = el.getBoundingClientRect().top;
-                const windowHeight = window.innerHeight;
-
-                if (elementTop < windowHeight - 100) {
-                    el.classList.add('active');
-                }
-            });
         };
+        const putar = kini => {
+            const dt = Math.min(.05, (kini - lalu) / 1000 || 0); lalu = kini; t += dt;
+            gejolak += (tujuan - gejolak) * dt * .9;
+            lebar += (lebarTujuan - lebar) * dt * .75;
+            gambar();
+            jalan = terlihat && !document.hidden ? requestAnimationFrame(putar) : 0;
+        };
+        const mulai = () => { if (!diam && !jalan) { lalu = performance.now(); jalan = requestAnimationFrame(putar); } };
+        new ResizeObserver(() => {
+            const d = Math.min(2, devicePixelRatio || 1);
+            L = arus.clientWidth; T = arus.clientHeight;
+            kanvas.width = L * d; kanvas.height = T * d; c.setTransform(d, 0, 0, d, 0, 0); gambar();
+        }).observe(arus);
+        new IntersectionObserver(e => { terlihat = e[0].isIntersecting; if (terlihat) mulai(); }).observe(arus);
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) mulai(); });
+        mulai();
 
-        window.addEventListener('scroll', revealOnScroll);
-        window.addEventListener('load', revealOnScroll);
-
-        // FAQ Accordion
-        const faqItems = document.querySelectorAll('.faq-item');
-
-        faqItems.forEach(item => {
-            const trigger = item.querySelector('.faq-trigger');
-
-            trigger.addEventListener('click', () => {
-                // Close all other items
-                faqItems.forEach(otherItem => {
-                    if (otherItem !== item && otherItem.classList.contains('active')) {
-                        otherItem.classList.remove('active');
-                    }
-                });
-
-                // Toggle current item
-                item.classList.toggle('active');
-            });
-        });
-
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
+        // Latihan napas: 4 detik tarik, 6 detik hembuskan, 6 putaran = 1 menit
+        const napas = $('.napas'), besar = napas.querySelector('b'), kecil = napas.querySelector('small');
+        let jeda = 0;
+        const tulis = (a, b) => { besar.textContent = a; kecil.textContent = b; };
+        const fase = (skala, lama) => { napas.style.setProperty('--lama', lama + 's'); napas.style.setProperty('--skala', skala); };
+        const berhenti = (a, b) => { clearTimeout(jeda); jeda = 0; tujuan = .8; lebarTujuan = 1; fase(.92, .8); tulis(a, b); };
+        const langkahNapas = n => {
+            if (n === 12) return berhenti('Alhamdulillah', 'Ketuk untuk mengulang');
+            const tarik = n % 2 === 0, sisa = 6 - (n >> 1);
+            tujuan = Math.max(.12, .7 - n * .06);
+            lebarTujuan = tarik ? 1.75 : .5;
+            fase(tarik ? 1.12 : .8, tarik ? 4 : 6);
+            tulis(tarik ? 'Tarik napas' : 'Hembuskan', sisa > 1 ? sisa + ' putaran lagi' : 'Putaran terakhir');
+            jeda = setTimeout(langkahNapas, tarik ? 4000 : 6000, n + 1);
+        };
+        napas.addEventListener('click', () => jeda ? berhenti('Coba tenang sebentar', 'Latihan napas 1\u00a0menit') : langkahNapas(0));
+    })();
     </script>
 </body>
 </html>
